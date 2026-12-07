@@ -1,0 +1,45 @@
+name: Bug Report
+description: File a bug report
+title: "[Bug]: "
+type: Bug
+body:
+  - type: checkboxes
+    id: pre-flight-checks
+    attributes:
+      label: Pre-flight Checks
+      description: Confirm the following before submitting
+      options:
+        - label: I searched existing issues for duplicates
+          required: true
+        - label: I tested against the latest release
+  - type: textarea
+    id: encounter-details
+    attributes:
+      label: What did you encounter?
+      description: Please describe the bug with as much information as you are able to provide.
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: Clear, numbered steps to reproduce the behavior
+      placeholder: |-
+        1. 
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log Output (if available)
+      description: Feel free to paste any terminal output related to the issue.
+      render: text
+  - type: textarea
+    id: additional-details
+    attributes:
+      label: Additional Details
+      description: Feel free to add any additional details in this box.
+    validations:
+      required: true
